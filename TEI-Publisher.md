@@ -9,3 +9,7 @@ Following instructions here (using Docker): https://teipublisher.com/exist/apps/
 3. Run `docker run -p 8081:8080 -p 8444:8443 --name teipublisher existdb/teipublisher:latest`
 
 ## Usage
+
+A great introduction is the workshop given by Wolfgang Meier:
+
+* https://github.com/eeditiones/workshop
