@@ -16,7 +16,7 @@
    1. Mattermost: https://musicology.epfl.ch/mattermost/ddd/ 
    1. GitHub issues
 
-**Part II: Introduction to tools**
+**Part II: Introduction to tools (12:00-16:00)**
 
 1. Transkribus: Segmentation, OCR-Correction, and Annotation
 1. TEI Publisher: Rendering, Publication
