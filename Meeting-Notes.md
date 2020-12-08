@@ -1,8 +1,8 @@
-# Kick-off Meeting January
+## Kick-off Meeting January
 
 * Participants: 
 
-## Outline
+### Outline
 
 1. Brief intro of everyone 
 1. Timeline of project
@@ -11,6 +11,6 @@
    1. Transkribus: Segmentation, OCR-Correction, and Annotation
    2. TEI Publisher: Rendering, Publication
 
-## Todos
+### Todos
 
 * 
