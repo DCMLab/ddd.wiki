@@ -19,4 +19,4 @@
 
 ### Todos
 
-* Add assistants to GH Page
+* Add assistants to GH Page (use impresso template?)
