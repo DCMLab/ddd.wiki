@@ -4,18 +4,22 @@
 
 ### Outline
 
+**Part I: Project organization (9:00-11:00)**
+
 1. Brief intro of everyone 
-1. Time-keeping of working hours (Google Sheets)
-1. Internal communication
-   1. Email (list)?
-   1. Slack / Mattermost / ...
-   1. GitHub issues
 1. Timeline of project - Milestones
 1. Project organization (GitHub)
 1. Website - GitHub Pages / Django / etc. 
-1. Introduction to tools
-   1. Transkribus: Segmentation, OCR-Correction, and Annotation
-   2. TEI Publisher: Rendering, Publication
+1. Time-keeping of working hours (Google Sheets)
+1. Internal communication
+   1. Email (list)?
+   1. Mattermost: https://musicology.epfl.ch/mattermost/ddd/ 
+   1. GitHub issues
+
+**Part II: Introduction to tools**
+
+1. Transkribus: Segmentation, OCR-Correction, and Annotation
+1. TEI Publisher: Rendering, Publication
 
 ### Todos
 
