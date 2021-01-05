@@ -1,6 +1,6 @@
 ## Kick-off Meeting January
 
-* Participants: 
+Participants: FM, FB, CM, MF, MK
 
 ### Outline
 
