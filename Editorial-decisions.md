@@ -1,6 +1,29 @@
+## Workflow
+
+### Choose document
+1. Pick a source
+1. Pick a page
+
+### Segmentation 
+
+1. Change to "Segmentation view"
+1. Delete all redundant segments
+1. Split into several TextRegions and other regions
+1. In case a horizontal or vertical split is not possible, use the Polygon split but make sure that it completely separates the preceding from the following regions.
+1. Declare Element type (e.g. TextRegion, Music)
+
+### Transkription
+
+...
+
 ## General points 
 
 1. We are not interested in a digital edition that reproduces the sources as closely as possible but in an edition that represents the content of the texts. As such, we do not transcribe title pages, tables of contents, indices etc. Those can be automatically generated from metadata and structural markup.
+1. We do transcribe the following textual markup: _italics_, *boldface*, and l e t t e r s p a c e d, possibly nested, e.g. "_This is **really** important_".
+1. No spaces before commas (","), semicolons (";"), colons (":"), question marks ("?"), exclamation marks ("!"), etc.
+1. Spaces around dashes ("-" and "--") as in the source.
+1. Sometimes there is something printed on the pages that stems from the printing or digitization procedure and which is not part of the text written by the author (e.g. "Riemann, Harmonielehre, 3", "Digitized by Google", etc.). We do **not** transcribe this.
+1. Separators, such as long lines or a sequence of asterisks between chapters or illustrative images are not to be transcribed.
 
 ## Specific markup
 
