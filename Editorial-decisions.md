@@ -32,3 +32,7 @@
 Often, our sources contain specific musical symbols and expressions that are difficult or impossible to transcribe using Transkribus. We will mark them up with a specific tag (to be determined) and at a later stage replace them with appropriate LaTeX markup which should be powerful enough to cover all cases.
 
 For example, Riemann (1880), p. 37 has these symbols inline: ![](https://user-images.githubusercontent.com/43856420/103763619-63e11800-501a-11eb-9588-4dfa8707edd9.png), which we can transkribe as `$\bcancel{g}^{\text{7}}$, $\bcancel{a}^{\text{VII}}$;` 
+
+### Super-script and sub-script prefixes and suffixes for musical letters
+
+Sometimes, authors may use dashes in front of note-names to indicate certain meanings. (i. e. "Ideen zu einer Lehre der Tonvorstellungen", page 25). On said page, the author enumerates different series of notes in brackets, each with a modifying prefix associated with it. one should match the text by using super- and subscript for each of the 3-, 2-, - type symbols. For consistency's sake, "_f" is always represented as "-f", but with the "-" being subscript", as opposed to a normal underscore without sub-script.
