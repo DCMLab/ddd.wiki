@@ -10,9 +10,10 @@ _[So far, this is just a very rough outline]_
 - Connecting dashes are almost never recognized as "angled dash", but as normal dashes.
 - Umlauts are sometimes confused with their counterpart (ü = u ; ä = a, ö = o)
 - Some lines are doubled in wrong paragraphs and need to be removed
+- Sometimes merges words printed close to one another.
 - "Digitized by" [Google] needs to removed on most pages.
 
-## Spelling in Text
+## Unusual spelling in Text
 
 - Avoiding capital Ä? -> "Aesserlich-äusserste" (p. 25, 4-3)
 - Sometimes capitalizes "Das" in the middle of a line (see pp. 5, 31, 336), when not used as an article to a noun. (i. e. "[...] über Das nachzudenken, was ihnen durch das natürliche Gefühl gesichert scheint", pp. 5f.)
@@ -26,7 +27,7 @@ _[So far, this is just a very rough outline]_
 
 ## OCR Quality and most common errors
 
-- 
+- OCR generally accurate for most normal text here.
 - Umlauts: small problems, particularly capital Ö = O
 - paragraphs are numbered as "- 2 -", which often need to be adjusted manually.
 - Single quotation marks are often missing or wrongly replaced.
