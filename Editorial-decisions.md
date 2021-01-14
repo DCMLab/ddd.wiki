@@ -22,6 +22,7 @@
 1. We do transcribe the following textual markup: _italics_, *boldface*, and l e t t e r s p a c e d, possibly nested, e.g. "_This is **really, r e a l l y** important_".
 1. No spaces before commas (","), semicolons (";"), colons (":"), question marks ("?"), exclamation marks ("!"), etc.
 1. Spaces around dashes ("-" and "--") as in the source.
+1. Ratios such as "80:81", often appearing as "80 : 81" in texts, should be represented without spaces around the ":" - at least until a way to use non-breakable spaces be discovered.
 1. When a source, due to being written in Fraktur font, uses a double line as a dash, the transcription will modernize it to a single dash. (i. e. "C dur=Tonart" becomes "C dur-Tonart")
 1. Sometimes there is something printed on the pages that stems from the printing or digitization procedure and which is not part of the text written by the author (e.g. "Riemann, Harmonielehre, 3", "Digitized by Google", etc.). We do **not** transcribe this.
 1. Separators, such as long lines or a sequence of asterisks between chapters or illustrative images are not to be transcribed.
