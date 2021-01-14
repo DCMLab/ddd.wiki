@@ -25,6 +25,7 @@
 1. When a source, due to being written in Fraktur font, uses a double line as a dash, the transcription will modernize it to a single dash. (i. e. "C dur=Tonart" becomes "C dur-Tonart")
 1. Sometimes there is something printed on the pages that stems from the printing or digitization procedure and which is not part of the text written by the author (e.g. "Riemann, Harmonielehre, 3", "Digitized by Google", etc.). We do **not** transcribe this.
 1. Separators, such as long lines or a sequence of asterisks between chapters or illustrative images are not to be transcribed.
+1. New paragraphs should be split in different TextRegions and marked as "paragraphs" when they indicate thematically closed units (e. g. Weitzmann (1860 and 1861) where the separation is indicated by the space at the beginning of the line).
 
 ## Specific markup
 
