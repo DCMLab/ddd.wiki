@@ -45,6 +45,7 @@ _[So far, this is just a very rough outline]_
 
 - OCR seems to be accurate for most normal words.
 - Dashes at the end of the line are transcribed correctly about half of the time.
+- Sometimes letters are missing in the transcription due to being a little faded in the scan.
 - Lots of unique symbols, need to be added manually
 
 
