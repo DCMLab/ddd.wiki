@@ -63,3 +63,14 @@ _[So far, this is just a very rough outline]_
 
 ## OCR Quality and most common errors
 - The automated line detection is completely faulty for most of the document.
+
+# Kunkel 1863
+
+## Scan and OCR Quality
+- The scanned pages have a lot of visual noise, leading Transkribus to detect lots of wrong text regions within it. Drawing baselines manually is almost worth it timewise, I feel.
+- also takes some time to merge lines, but is manageable.
+- The text is reasonably well recognized, but does need careful correction, partly due to the noise interfering with the text.
+- Some letters on the left side are cutoff in the scan and need to be discerned by context
+
+## Unusual spellings
+- Uses a "2c." looking shorthand for "etc."
