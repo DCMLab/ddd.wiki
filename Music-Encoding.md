@@ -47,7 +47,7 @@ Since the display on the website relies on MEI, the `.krn` files need to be tran
 Locally, a batch of files can be converted with 
 
 ```
-for f in *.krn; do verovio --all-pages $f -t mei; done
+for f in *.krn; do verovio --all-pages -t mei $f; done
 ```
 
 The `--all-pages` flag is necessary to include the metadata as well.
