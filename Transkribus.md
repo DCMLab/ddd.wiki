@@ -46,3 +46,21 @@
 ## Usage
 
 tbc...
+
+## A common bug during the Segmentation process: Empty or misplaced lines after separating regions.
+
+During the segmentation process, including the automated one but more relevantly manual splitting of text regions, there is a chance of Transkribus creating unwanted or wrongly assigned lines.
+
+It is possible to identify modified lines by looking at the "Layout" part of the GUI, specifically the column called "ID". In this column, the original lines are named something like "r1|17", whereas any newly created, modified or merged line has an ID starting with "line_" followed by a long string of digits, e.g. "line_161348484833475_848".
+
+![NewLines](https://user-images.githubusercontent.com/75686579/109944278-5cff1a80-7cd6-11eb-9153-7f47a3187c23.png)
+
+When you encounter such IDs immediately after separating text regions, it is a helpful indication of where faulty lines may have been created.
+
+On this page, we see several "line_16..." lines near the beginning or end of paragraphs. Clicking on them reveals that most of them are in fact empty, and should simply be deleted using the "remove a shape" button. In the screenshot above, they also do not have an arrow before them, because there is no baseline inside. Some of the modified lines with arrows may be perfectly fine though, so it's important to not delete blindly. 
+
+They sometimes might, however, be misplaced, which is the second possibly ramification of this bug: I have frequently experienced that the last line of a paragraph appeared to be missing, even though I see a red line under it on the image. In such cases, looking for "line_16xxx" lines in other paragraph helped to find it. They often at the end of a different paragraph. Such lines can then be simply reintegrated into the correct textRegion by drag-and-drop. 
+
+The **cause** of this bug, according to my experience, seems to be when segmentation interferes with some of the baselines by Transkribus. That is at least my best guess, as it often happened when I had to separate elements printed very close to each other. It also might more commonly happen when the image is at a lower resolution, but that is only a running hypothesis at this point.
+
+The practical **consequence** of this bug's existence is that one should always (re-)check the lines _after_ separating regions.
