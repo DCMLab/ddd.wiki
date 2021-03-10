@@ -64,3 +64,22 @@ They sometimes might, however, be misplaced, which is the second possibly ramifi
 The **cause** of this bug, according to my experience, seems to be when segmentation interferes with some of the baselines by Transkribus. That is at least my best guess, as it often happened when I had to separate elements printed very close to each other. It also might more commonly happen when the image is at a lower resolution, but that is only a running hypothesis at this point.
 
 The practical **consequence** of this bug's existence is that one should always (re-)check the lines _after_ separating regions.
+
+## A good setting for automatic transcription
+
+
+Transkribus offers several models for OCR. Most are trained on and designed for handwritten documents, e.g. in the German kurrent script.
+
+For most documents, the following setting is probably a good choice:
+
+**CITlab HTR 10810**
+
+* **Net Name: ONB_Newseye_GT_M1+**
+* **Language: german**
+* **Language model from training data**
+
+ONB_Newseye is described as follows:
+
+_"The model works well with German "Fraktur" script from late 18th century to mid of 20th century. It also reads roman typeface which might be included in the documents. The model was created in the NewsEye project and is based on training data coming from the ANNO collection of the Austrian National Library. Note: the model is trained on German language documents and will therefore be less performant on other languages."_
+
+Though designed primarily for Fraktur texts, it appears to yield great results for Faktur and non-Fraktur documents alike. While certain texts' typefaces may be better recognized by other models, the above setting is a good general starting point. Setting the language model to "training data" seems to improve performance, as the language in the training data largely matches the historical state of German used in the ddd-corpus.
