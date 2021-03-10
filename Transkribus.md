@@ -68,9 +68,9 @@ The practical **consequence** of this bug's existence is that one should always 
 ## A good setting for automatic transcription
 
 
-Transkribus offers several models for OCR. Most are trained on and designed for handwritten documents, e.g. in the German kurrent script.
+Transkribus offers several models for OCR. Most are trained on and designed for handwritten documents, e.g. in the German kurrent script. There are also a number of models for printed texts in German.
 
-For most documents, the following setting is probably a good choice:
+For most documents in the corpus, the following setting is probably a good choice to run automated transcription:
 
 **CITlab HTR 10810**
 
