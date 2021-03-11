@@ -65,6 +65,9 @@ The **cause** of this bug, according to my experience, seems to be when segmenta
 
 The practical **consequence** of this bug's existence is that one should always (re-)check the lines _after_ separating regions.
 
+**_Warning: Empty lines lead to empty pages_**: The mentioned bug's relevance increases in conjunction with another: Running text recognition on a page that has an "empty" line will lead to the entire page not being transcribed. It causes an error called "Baseline2Polygon failed". So it is absolutely crucial to check each page for empty lines. It can be remedied though by simply deleting the empty line and re-running OCR on "current page".
+
+
 ## A good setting for automatic transcription
 
 
