@@ -67,6 +67,7 @@ The practical **consequence** of this bug's existence is that one should always 
 
 **_Warning: Empty lines lead to empty pages_**: The mentioned bug's relevance increases in conjunction with another: Running text recognition on a page that has an "empty" line will lead to the entire page not being transcribed. It causes an error called "Baseline2Polygon failed". So it is absolutely crucial to check each page for empty lines. It can be remedied though by simply deleting the empty line and re-running OCR on "current page".
 
+![image](https://user-images.githubusercontent.com/75686579/110781804-9f8c9e00-8266-11eb-8855-a98b3706569a.png)
 
 ## A good setting for automatic transcription
 
