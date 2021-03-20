@@ -87,3 +87,19 @@ ONB_Newseye is described as follows:
 _"The model works well with German "Fraktur" script from late 18th century to mid of 20th century. It also reads roman typeface which might be included in the documents. The model was created in the NewsEye project and is based on training data coming from the ANNO collection of the Austrian National Library. Note: the model is trained on German language documents and will therefore be less performant on other languages."_
 
 Though designed primarily for Fraktur texts, it appears to yield great results for Faktur and non-Fraktur documents alike. While certain texts' typefaces may be better recognized by other models, the above setting is a good general starting point. Setting the language model to "training data" seems to improve performance, as the language in the training data largely matches the historical state of German used in the ddd-corpus.
+
+
+## Miscellaneous tips
+
+1. **Avoiding scrolling when marking over several lines**: When trying to highlight a word or phrase which extends over more than one line, it is generally advisable to make sure that the line is set near the center of the transcription box. Marking near the edge of the box can cause Transkribus to scroll extremely rapidly, since selecting the highest or lowest line on the screen moves the box automatically.
+2. **Choice of font for proper display of special characters**: In the default font of Transkribus 1.13, certain characters, most relevantly long lines and quotation mark, are not properly displayed in the transcription box. e.g. A long line would show up vertically instead of horizontally, making it hard to distinguish from "|". At the bottom of the box, there is a symbol called "Transcription settings..." to the right side. From there, the font can be changed according to preference.
+3. **Rendering Letterspace**: In the corpus documents, the use of letterspace is the most used means of emphasizing a word. By default, Transkribus does not show spaced letters in its transcription box, so the text style is only indicated by a line below it, which could stand for a number of different styles. It is therefore recommended to activate the rendering of letterspace, which can also be found in "Transcription settings"->"Rendered Tag Styles":
+![image](https://user-images.githubusercontent.com/75686579/111876411-eed97980-899e-11eb-8681-7ba79bbb6e4f.png)
+
+
+
+
+
+
+
+
