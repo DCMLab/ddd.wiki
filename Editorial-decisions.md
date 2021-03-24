@@ -19,6 +19,8 @@
 ## General points 
 
 1. We are not interested in a digital edition that reproduces the sources as closely as possible but in an edition that represents the content of the texts. As such, we do not transcribe title pages, tables of contents, indices etc. Those can be automatically generated from metadata and structural markup.
+1. Table of Contents and other types of non-content pages (i.e. index, corrections) will not be transcribed.
+1. In documents which contain a "corrections" page, the correction will be carried out in the transcription, if possible.
 1. Transcriptions of "pagenumber" elements should only contain an arabic or roman numeral, disregarding graphical choices such as "- 6 -" or "1.".
 1. We do transcribe the following textual markup: _italics_, *boldface*, and l e t t e r s p a c e d, possibly nested, e.g. "_This is **really, r e a l l y** important_".
 1. No spaces before commas (","), semicolons (";"), colons (":"), question marks ("?"), exclamation marks ("!"), etc.
