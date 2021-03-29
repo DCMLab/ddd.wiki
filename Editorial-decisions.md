@@ -22,7 +22,8 @@
 1. Table of Contents and other types of non-content pages (i.e. index, corrections) will not be transcribed.
 1. In documents which contain a "corrections" page, the correction will be carried out in the transcription, if possible.
 1. Transcriptions of "pagenumber" elements should only contain an arabic or roman numeral, disregarding graphical choices such as "- 6 -" or "1.".
-1. We do transcribe the following textual markup: _italics_, *boldface*, and l e t t e r s p a c e d, possibly nested, e.g. "_This is **really, r e a l l y** important_".
+1. We do transcribe the following textual markup: _italics_, *boldface*, and l e t t e r s p a c e d, possibly nested, e.g. "_This is **really, r e a l l y** important_". A change of font in the source (e. g. roman font interjected into Fraktur text), will not be represented as textual markup.
+1. In terms of textual markup on emphases, headings, notenames etc., the transcription will try to follow the stylistic choices of the original where possible, except when it interferes with one of the guidelines here mentioned.
 1. No spaces before commas (","), semicolons (";"), colons (":"), question marks ("?"), exclamation marks ("!"), etc.
 1. Spaces around dashes ("-" and "--") as in the source.
 1. Punctuation after a highlighted unit should not be included in the textStyle tag, unless it is actually highlighted as well.
@@ -33,6 +34,8 @@
 1. New paragraphs should be split in different TextRegions and marked as "paragraphs" when they indicate thematically closed units (e. g. Weitzmann (1860 and 1861) where the separation is indicated by the space at the beginning of the line).
 
 ## Specific markup
+
+1. Where a part of the original page appears to be missing from the scan, it will be indicated by using the structure type "missing", to be later supplemented from a different source.
 
 ### Musical expressions
 
