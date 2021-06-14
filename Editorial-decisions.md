@@ -26,7 +26,7 @@
 1. In terms of textual markup on emphases, headings, notenames etc., the transcription will try to follow the stylistic choices of the original where possible, except when it interferes with one of the guidelines here mentioned.
 1. No spaces before commas (","), semicolons (";"), colons (":"), question marks ("?"), exclamation marks ("!"), etc.
 1. Spaces around dashes ("-" and "--") as in the source.
-1. Punctuation after a highlighted unit should not be included in the textStyle tag, unless it is actually highlighted as well.
+1. Punctuation after a highlighted unit should not be included in the textStyle tag, unless it is actually highlighted as well. If the highlighting concerns longer units (phrases, sentences, paragraphs), punctuation (with the exception of quotation marks) within the unit may be included in the highlighting up to before the final punctuation mark.
 1. Ratios such as "80:81", often appearing as "80 : 81" in texts, should be represented without spaces around the ":" - at least until a way to use non-breakable spaces be discovered.
 1. When a source, due to being written in Fraktur font, uses a double line as a dash, the transcription will modernize it to a single dash. (i. e. "C dur=Tonart" becomes "C dur-Tonart")
 1. Sometimes there is something printed on the pages that stems from the printing or digitization procedure and which is not part of the text written by the author (e.g. "Riemann, Harmonielehre, 3", "Digitized by Google", etc.). We do **not** transcribe this.
