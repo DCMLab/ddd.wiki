@@ -1,71 +1,65 @@
-## Workflow
+# Editorial Guidelines
 
-### Choose document
-1. Pick a source
-1. Pick a page
-
-### Segmentation 
-
-1. Change to "Segmentation view"
-1. Delete all redundant segments
-1. Split into several TextRegions and other regions
-1. In case a horizontal or vertical split is not possible, use the Polygon split but make sure that it completely separates the preceding from the following regions.
-1. Declare Element type (e.g. TextRegion, Music)
-
-### Transkription
-
-...
-
-### Editorial Guidelines
-
-## General points 
+## 1. General points 
 
 1. We are not interested in a digital edition that reproduces the sources as closely as possible but in an edition that represents the content of the texts. As such, we do not transcribe title pages, tables of contents, indices etc. Those can be automatically generated from metadata and structural markup.
 1. Table of Contents and other types of non-content pages (i.e. index, corrections) will not be transcribed.
 1. In documents which contain a "corrections" page, the correction will be carried out in the transcription, if possible.
 1. Sometimes there is something printed on the pages that stems from the printing or digitization procedure and which is not part of the text written by the author (e.g. "Riemann, Harmonielehre, 3", "Digitized by Google", etc.). We do **not** transcribe this.
 1. Separators, such as long lines or a sequence of asterisks between chapters or illustrative images are not to be transcribed.
-1. Transcriptions of "pagenumber" elements should only contain an arabic or roman numeral, disregarding graphical choices such as "- 6 -" or "1.".
 
-## Segmentation and use of structureTypes
+## 2. Segmentation and use of Structure Types
 
-[T. B. D. : List of all structureTypes and when to use them]
+with element Type = `TextRegion`
+* `page-number` (should only contain an arabic or roman numeral in transcription, disregarding graphical elaborations such as "- 6 -" or "1.")
+* `heading` (for all headings regardless of level)
+* `paragraph` (the beginning of a new paragraph is often indicated by the space at the beginning of the line.
+* `paragraph-continued` (_continued_ tags are to be used if the selected region does not contain the end of the unit, but is going to be continued after a floating element, list or page-break.)
+* `footnote` (each footnote receives its own markup.)
+* `footnote-continued` (if a footnote is interrupted by a float or continued on the next page)
+* `list` (for vertically structured enumerations with two or more elements)
+* `list-continued`
+* `caption`
+* `other` (mostly has been used for title pages and such)
 
-## Emphasis
+with element Type = `Graphic` OR `Music` OR `Math` OR `Table`
+* `floating`
+* `floating-continued`
+* `missing` (Where a part of the original page appears to be missing from the scan, it will be indicated by using the structure type "missing", to be later supplemented from a different source => Weitzmann 1860, Oettingen)
+
+## 3. Emphases
 
 1. We do transcribe the following textual markup: _italics_, *boldface*, and l e t t e r s p a c e d, possibly nested, e.g. "_This is **really, r e a l l y** important_". A change of font in the source (e. g. roman font interjected into Fraktur text), will not be represented as textual markup.
 1. Text alignment, such as centralized text, is also not represented in the transcription.
 1. In terms of textual markup on emphases, headings, notenames etc., the transcription will try to follow the stylistic choices of the original where possible, except when it interferes with one of the guidelines here mentioned.
+1. Drop caps get ignored in Transcription.
 
-## Punctuation
+## 4. Punctuation
 
 1. No spaces before commas (","), semicolons (";"), colons (":"), question marks ("?"), exclamation marks ("!"), etc.
 1. Spaces around dashes ("-" and "--") as in the source.
 1. Punctuation after a highlighted unit should not be included in the textStyle tag, unless it is actually highlighted as well. If the highlighting concerns longer units (phrases, sentences, paragraphs), punctuation (with the exception of quotation marks) within the unit may be included in the highlighting up to before the final punctuation mark.
 1. Ratios such as "80:81", often appearing as "80 : 81" in texts, should be represented without spaces around the ":" - at least until a way to use non-breakable spaces be discovered.
-1. When a source, due to being written in Fraktur font, uses a double line as a dash, the transcription will modernize it to a single dash. (i. e. "C dur=Tonart" becomes "C dur-Tonart")
-1. All transcription will use the following symbols: opening: `„` (Double Low-9 Qutation mark, U+201E); closing: `”` (Right double quotation mark, U+0201D), as found in Transkribus virtual keyboard.
+1. When a source, due to being written in Fraktur font, uses a double line as a hyphen/dash, the transcription will modernize it to a single dash. (i. e. "C dur=Tonart" becomes "C dur-Tonart")
+1. All double quotationmarks will be unified to the following symbols: opening: `„` (Double Low-9 Qutation mark, U+201E); closing: `”` (Right double quotation mark, U+0201D), as found on Transkribus' virtual keyboard.
 1. Only the beginning and end of a quote will be indicated by a quotation mark, disregarding the antiquated citation style where each line begins with an opening quotation mark.
 1. Symbols indicating an omission in a quote will be transcribed as they appear in the text, i. e. as periods seperated by spaces. `. . . . .` 
 
-1. New paragraphs should be split in different TextRegions and marked as "paragraphs" when they indicate thematically closed units (e. g. Weitzmann (1860 and 1861) where the separation is indicated by the space at the beginning of the line).
+## 5. Musical expressions
 
-## Specific markup
-
-1. Where a part of the original page appears to be missing from the scan, it will be indicated by using the structure type "missing", to be later supplemented from a different source.
 1. Musical time signatures in the text will be transcribed using unicode fractions, as generated by the tool https://qaz.wtf/u/fraction.cgi?text=4%2F4. For the sake of unity, the "over and under" Form will be used in all circumstances, even where a single codepoint form happens to exist. So "³⁄₄" will be used instead of "¾", since the latter does not have a comparable form in most common musical timesignatures.
+1. Roman numerals, as used in harmonic analysis, will be signified using the normal letters V, V, v and i in combination.
+1. Subscript/superscript as in source.
+1. Lines written above or below notes (notation used by: Kunkel, Oettingen) are represented using one `}` per line (for above) and one `{` per line for below, always immediately after the name of the note. For example, `c{` would be a c with one line below it, while `c}}` would be a c with two lines above it.
+1. For primes added after notenames, the unicode symbols `′`, `″` and `‴` are used (see Transkribus virtual keyboard). A double prime is neither two single primes (`′′`), nor a closing quoation mark (`”`). The low equivalent of primes, however, is represented using a single low-9 quotation mark `‚` (*not* a comma). See this example line from Oettingen, p. 13[=image 21]:
 
+![image](https://user-images.githubusercontent.com/75686579/124502701-3eb04500-ddc4-11eb-86b9-8c7c3d6db5b9.png)
 
-## Musical expressions
+## 6. Placeholders
 
-1. [Subscript/superscript as in source]
-1. [Primes]
-1. [c}} notation (Kunkel, Oettingen)]
+1. For music examples or graphical illustrations which appear _in line_ with the text, the placeholders `$$MUSIC` and `$$GRAPHIC` are used respectively. They are written directly into the transcription text.
 
-Often, our sources contain specific musical symbols and expressions that are difficult or impossible to transcribe using Transkribus. We will mark them up with a specific tag (to be determined) and at a later stage replace them with appropriate LaTeX markup which should be powerful enough to cover all cases.
-
+2. If specific musical symbols and expressions are difficult or impossible to transcribe using Transkribus (other than the ones mentioned above), we will also signify them with `$$GRAPHIC` and at a later stage replace them with appropriate LaTeX markup which should be powerful enough to cover all cases.
 For example, Riemann (1880), p. 37 has these symbols inline: ![](https://user-images.githubusercontent.com/43856420/103763619-63e11800-501a-11eb-9588-4dfa8707edd9.png), which we can transkribe as `$\bcancel{g}^{\text{7}}$, $\bcancel{a}^{\text{VII}}$;` 
 
-## Placeholders
-
-[$$GRAPHIC, $$MUSIC, $$MATH, T. B. D.]
+3. If the expression is mathematical in nature, such as a fraction or a matrix, $$MATH is to be used.
