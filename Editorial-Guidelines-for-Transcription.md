@@ -51,7 +51,7 @@ with element Type = `Graphic` OR `Music` OR `Math` OR `Table`
 1. Roman numerals, as used in harmonic analysis, will be signified using the normal letters V, V, v and i in combination.
 1. Subscript/superscript as in source.
 1. Lines written above or below notes (notation used by: Kunkel, Oettingen) are represented using one `}` per line (for above) and one `{` per line for below, always immediately after the name of the note. For example, `c{` would be a c with one line below it, while `c}}` would be a c with two lines above it.
-1. For primes added after notenames, the unicode symbols `′`, `″` and `‴` are used (see Transkribus virtual keyboard). A double prime is neither two single primes (`′′`), nor a closing quoation mark (`”`). The low equivalent of primes, however, is represented using a single low-9 quotation mark `‚` (*not* a comma). See this example line from Oettingen, p. 13[=image 21]:
+1. For primes added after notenames, the unicode symbols `′`, `″` and `‴` are used (see Transkribus virtual keyboard). A double prime is neither two single primes (`′′`), nor a closing quoation mark (`”`). The low equivalent of primes, however, is represented using one or several single low-9 quotation marks `‚` (*not* a comma). See this example line from Oettingen, p. 13[=image 21]:
 
 ![image](https://user-images.githubusercontent.com/75686579/124502701-3eb04500-ddc4-11eb-86b9-8c7c3d6db5b9.png)
 
