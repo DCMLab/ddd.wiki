@@ -96,10 +96,18 @@ Though designed primarily for Fraktur texts, it appears to yield great results f
 3. **Rendering Letterspace**: In the corpus documents, the use of letterspace is the most used means of emphasizing a word. By default, Transkribus does not show spaced letters in its transcription box, so the text style is only indicated by a line below it, which could stand for a number of different styles. It is therefore recommended to activate the rendering of letterspace, which can also be found in "Transcription settings"->"Rendered Tag Styles":
 ![image](https://user-images.githubusercontent.com/75686579/111876411-eed97980-899e-11eb-8681-7ba79bbb6e4f.png)
 
+## Export settings
 
+Client export
 
+Export Formats:
+* Transcribus
+* TEI
+* Simple TXT
+* Tag Export (Excel)
 
+TEI Export:
+* only select "Zone per region"
+* line breaks (`<lb/>`)
 
-
-
-
+Then synchronize to GitHub
